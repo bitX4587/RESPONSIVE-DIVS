@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PINTEREST CLONE</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        p {
+            font-family: Arial;
+        }
+
+        .container-input {
+            width: 96%;
+            display: block;
+            margin: 40px 20px 20px 20px;
+        }
+
+        .container1,
+        .container2,
+        .container3,
+        .container4,
+        .container5,
+        .container6 {
+            width: 300px;
+            display: inline-block;
+            margin: 20px 20px 20px 20px;
+            border: 2px solid;
+            border-radius: 10px;
+            border-width: 2px;
+            border-color: white;
+        }
+
+        .search {
+            border-width: 1px;
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 20px;
+            width: 100%;
+        }
+
+        .programmer1,
+        .programmer2,
+        .programmer3,
+        .programmer4,
+        .programmer5,
+        .programmer6 {
+            width: 100%;
+            vertical-align: top;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .programmer1-text,
+        .programmer2-text,
+        .programmer3-text,
+        .programmer4-text,
+        .programmer5-text,
+        .programmer6-text {
+            padding: 15px;
+            border-top: 2px solid;
+            border-color: white;
+            color: white;
+        }
+
+        .programmer1-author,
+        .programmer2-author,
+        .programmer3-author,
+        .programmer4-author,
+        .programmer5-author,
+        .programmer6-author {
+            padding: 15px;
+            color: white;
+        }
+
+        .programmer1-downloads,
+        .programmer2-downloads,
+        .programmer3-downloads,
+        .programmer4-downloads,
+        .programmer5-downloads,
+        .programmer6-downloads {
+            padding: 15px;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        span {
+            color: rgb(202, 111, 0);
+        }
+
+        span:hover {
+            cursor: pointer;
+            text-decoration: underline;
+            text-decoration-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-input">
+        <input class="search" type="text" placeholder="Search">
+    </div>
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container3">
+        <img class="programmer3" src="assets/Mercury_planet_or_foreign_planet_-4-removebg-preview.png" alt="programmer">
+
+        <p class="programmer3-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer3-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer3-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container4">
+        <img class="programmer4" src="assets/Mercury_planet_or_foreign_planet_-9-removebg-preview.png" alt="programmer">
+
+        <p class="programmer4-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer4-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer4-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container5">
+        <img class="programmer5" src="assets/realistic-sun-element-vector-gray-background_53876-118580-removebg-preview.png" alt="programmer">
+
+        <p class="programmer5-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer5-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer5-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container6">
+        <img class="programmer6" src="assets/saturn-image-view.png" alt="programmer">
+
+        <p class="programmer6-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer6-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer6-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+
+    <div class="container1">
+        <img class="programmer1" src="assets/fotor-ai-20240523232615.jpg" alt="programmer">
+
+        <p class="programmer1-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer1-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer1-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+    
+    <div class="container2">
+        <img class="programmer2" src="assets/fotor-ai-20240523232754.jpg" alt="programmer">
+
+        <p class="programmer2-text">
+            A <span>programmer</span> making his dreams come true. <strong>Dedication and perseverance</strong> is all it's need.
+        </p>
+
+        <p class="programmer2-author">
+            Created by: <span>Mark Partoza</span>
+        </p>
+
+        <p class="programmer2-downloads">
+            100,000,000 million downloads ✔️
+        </p>
+
+    </div>
+</body>
+</html>
